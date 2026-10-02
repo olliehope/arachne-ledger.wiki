@@ -20,7 +20,7 @@ Enable `/arachne rng on` and try `/arachne rng test legendary`. Arachne's Fang a
 
 ## Unexpected profit
 
-Inspect **Prices**, the selected Bazaar mode, and unpriced items. Check whether armor and Arack use NPC or salvage valuation. Changing a price does not change past entries until **Reprice session** is used.
+Inspect **Settings → Prices & salvage**, the selected Bazaar mode, and unpriced items. Check whether armor and Arack use NPC or salvage valuation. Changing a price does not change past entries until **Reprice session** is used.
 
 The mod estimates values before Bazaar tax. Spawned rewards that you did not collect and other marked purse gains can affect the estimate. Review the fight breakdown and correct missed or unwanted entries.
 

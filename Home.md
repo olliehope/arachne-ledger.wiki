@@ -14,7 +14,7 @@ Join Hypixel SkyBlock and press **O**, or run `/arachne`, to open the dashboard.
 
 Farm in Arachne's Sanctuary. The tracker records your summon costs, observed rewards, and eligible purse gains. Choose **Session** or **Total** to switch the displayed scope. Starting a new session keeps lifetime history.
 
-Profit uses your configured item values. Check **Prices** before relying on the estimate, especially for pets and other items without a default price.
+Profit uses your configured item values. Open **Settings → Prices & salvage** before relying on the estimate, especially for pets and other items without a default price. The default Minimal HUD keeps profit, hourly rates, and tracking status visible; customize it in **Settings → HUD**.
 
 ## Guide
 

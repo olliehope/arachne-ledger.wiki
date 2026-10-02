@@ -1,16 +1,24 @@
 # Settings
 
-Open the dashboard with **O** or `/arachne`. Display and price choices do not erase your saved history.
+Open **Settings** from the dashboard, run `/arachne settings`, or use Mod Menu's **Arachne Ledger → Configure** button. The hub contains **HUD**, **Tracking**, **Prices & salvage**, and **Graph**. Display and price choices do not erase your saved history.
 
 ## HUD
 
-Use **HUD** or `/arachne hud edit` to position and resize the live overlay, choose its layout, and toggle the background. The editor shows a preview outside the Sanctuary.
+Open **Settings → HUD** for three tabs:
+
+- **Rows:** independently show or hide the title, total profit, profit/hour, projected/hour, tracking status, loot items and their values, Scavenger coins, Crystal costs, Calling costs, kills, active time, scope, and unpriced warning.
+- **Items:** choose 0–8 loot rows, sort by recorded value, quantity, or name, and show or hide individual items. Hidden items still contribute to totals and profit.
+- **Display:** choose Text or Graph, a text layout, visibility, and background. **Move / resize** opens the draggable preview; scroll over it to resize. `/arachne hud edit` also opens the editor.
+
+**Minimal** is the default, showing the title, total profit, actual and projected hourly rates, and tracking status. **Classic** restores a fuller item-and-stat list. **Split** separates the item list from the summary.
+
+Changing **Text layout** rearranges your existing selections. **Apply preset** deliberately resets row toggles, item exclusions, sorting, and the loot-row limit to that preset, then selects the text HUD. Position and scale are kept. Graph rows and lines use the separate **Graph** settings.
 
 `/arachne hud on` and `/arachne hud off` control visibility. `/arachne hud always` toggles display throughout SkyBlock, including the waiting status. The HUD stays visible while chatting.
 
 ## Prices
 
-Set loot unit values and Calling costs on **Prices**. Items without a value still appear in the drop counts, but add no coins. Pet prices are manual.
+Set loot unit values and Calling costs on **Settings → Prices & salvage**. Items without a value still appear in the drop counts, but add no coins. Pet prices are manual.
 
 Crystals use the configured value of **2 Arachne Fragments + 16 Enchanted Spider Eyes + 16 Enchanted String** by default. Choose a fixed cost if you buy them at a different price. `/arachne crystal <coins>` sets that cost; `/arachne recipe` restores recipe valuation.
 
@@ -33,7 +41,9 @@ These settings value drops; they do not sell or salvage items. Upgraded gear bon
 
 ## Notifications and participation
 
-The default minimum damage is **10,000**. `/arachne mindamage <damage>` changes it for future fight results. `/arachne chat on|off` controls the local kill summary.
+Open **Settings → Tracking** to set minimum damage, kill chat, rare-drop titles, rare-drop values, and Scavenger collection. Click **Save** to apply the whole form; **Back** discards unsaved changes. Damage must be a whole number from 1 to 1 trillion. Invalid input leaves all draft choices unsaved.
+
+The default minimum damage is **10,000**. `/arachne mindamage <damage>` also changes it for future fight results. `/arachne chat on|off` controls the local kill summary. Hiding the Scavenger HUD row does not disable Scavenger collection.
 
 `/arachne rng on|off` controls rare-drop titles, and `/arachne rng value` toggles their recorded values. `/arachne rng test [epic|legendary|fang]` previews a title without recording loot. Titles last four visible seconds; menus and F1 pause their lifetime.
 
