@@ -18,9 +18,9 @@ Profit uses your configured item values. Check **Prices** before relying on the 
 
 ## Guide
 
-- [Settings](Settings): HUD, pricing, salvage, and notifications.
-- [Tracking and profit](Tracking-and-Profit): timing, damage qualification, graphs, and corrections.
-- [Troubleshooting](Troubleshooting): missing location, rewards, and save errors.
-- [Development](Development): building and finding the relevant code.
+- [Settings](https://github.com/olliehope/arachne-ledger/wiki/Settings): HUD, pricing, salvage, and notifications.
+- [Tracking and profit](https://github.com/olliehope/arachne-ledger/wiki/Tracking-and-Profit): timing, damage qualification, graphs, and corrections.
+- [Troubleshooting](https://github.com/olliehope/arachne-ledger/wiki/Troubleshooting): missing location, rewards, and save errors.
+- [Development](https://github.com/olliehope/arachne-ledger/wiki/Development): building and finding the relevant code.
 
 [Source](https://github.com/olliehope/arachne-ledger) · [Changelog](https://github.com/olliehope/arachne-ledger/blob/master/CHANGELOG.md) · [Report a bug](https://github.com/olliehope/arachne-ledger/issues)
